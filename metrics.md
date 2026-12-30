@@ -63,3 +63,4 @@ Returned orders count as purchases here, because the customer did choose to buy.
 4. **Purchase events appear to represent items, not orders.** There are 180,347 purchase events and 180,347 order items, but only 124,610 orders. Session conversion therefore should not be read as order conversion.
 5. **Conversion is unusually high.** Do not compare the 26.5% with real e-commerce benchmarks.
 6. **January 2019 and December 2026 are partial months.** Both are excluded from monthly trends.
+7. **The rise in monthly conversion is not a real improvement.** It goes from 31.8% (December 2024) to 60.5% (November 2026) because buying sessions grow while non-buying sessions stay flat at about 5,200 a month. This comes from how the data was generated.
